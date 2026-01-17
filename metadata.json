@@ -1,0 +1,5 @@
+{
+  "name": "Nazmul Islam AI Photo Editor",
+  "description": "A sophisticated AI-powered photo editing platform that allows users to transform images using natural language instructions, powered by Gemini 2.5 Flash Image.",
+  "requestFramePermissions": []
+}
